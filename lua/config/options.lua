@@ -20,7 +20,9 @@ vo.splitright = true
 vo.laststatus = 2
 vo.showcmd = true
 vo.scrolloff = 10
-vim.g.clipboard = "tmux"
+if vim.env.TMUX then
+  vim.g.clipboard = "tmux"
+end
 vo.clipboard = "unnamedplus"
 vo.updatetime = 300
 vo.wildmode = "longest:full,full"

@@ -81,6 +81,8 @@ if vim.fn.executable("tree-sitter") == 1 then
   require("nvim-treesitter").install(parsers_to_install)
 end
 
+vim.treesitter.language.register("bash", "conf")
+
 vim.api.nvim_create_autocmd("FileType", {
   group = vim.api.nvim_create_augroup("user-treesitter", { clear = true }),
   callback = function(event)

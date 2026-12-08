@@ -117,6 +117,10 @@
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
+    "qmk.nvim": {
+      "rev": "3c804c1480991e4837514900b22b9358cfd64fa1",
+      "src": "https://github.com/codethread/qmk.nvim"
+    },
     "render-markdown.nvim": {
       "rev": "9c235bedc4f96145e63fcad5b78cd78bce8822c4",
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"

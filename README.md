@@ -1,1 +1,1 @@
-# kjunghoan's Neovim config
+# Kjunghoan's Neovim Config

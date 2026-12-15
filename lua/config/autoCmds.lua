@@ -50,3 +50,13 @@ vim.api.nvim_create_autocmd("TextYankPost", {
     vim.hl.on_yank({ higroup = "Visual", timeout = 40 })
   end,
 })
+
+vim.api.nvim_create_autocmd({ "VimEnter", "FocusGained" }, {
+  group = augroup,
+  callback = function()
+    local word_list = vim.go.spellfile
+    if vim.fn.getftime(word_list) > vim.fn.getftime(word_list .. ".spl") then
+      vim.cmd("silent mkspell! " .. vim.fn.fnameescape(word_list))
+    end
+  end,
+})

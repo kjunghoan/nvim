@@ -75,3 +75,4 @@ vo.timeoutlen = 1000
 vo.backspace = { "start", "eol", "indent" }
 vo.undofile = true
 vo.foldmethod = "manual"
+vo.spellfile = vim.fn.expand("~/notes/personal/.spell/en.utf-8.add")

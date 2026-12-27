@@ -2,10 +2,10 @@
 local plain_lua_dependency_names = { "xml2lua", "lua-mimetypes" }
 
 vim.pack.add({
-  "https://github.com/nvim-neotest/nvim-nio",
-  "https://github.com/j-hui/fidget.nvim",
-  "https://github.com/manoelcampos/xml2lua",
-  "https://github.com/lunarmodules/lua-mimetypes",
+  gh("nvim-neotest/nvim-nio"),
+  gh("j-hui/fidget.nvim"),
+  gh("manoelcampos/xml2lua"),
+  gh("lunarmodules/lua-mimetypes"),
 })
 
 for _, plugin_data in ipairs(vim.pack.get(plain_lua_dependency_names, { info = false })) do
@@ -13,7 +13,7 @@ for _, plugin_data in ipairs(vim.pack.get(plain_lua_dependency_names, { info = f
 end
 
 
-vim.pack.add({ "https://github.com/rest-nvim/rest.nvim" })
+vim.pack.add({ gh("rest-nvim/rest.nvim") })
 
 vim.keymap.set("n", "<leader>rr", "<cmd>Rest run<cr>", { desc = "Run Request" })
 vim.keymap.set("n", "<leader>rl", "<cmd>Rest last<cr>", { desc = "Run Last" })

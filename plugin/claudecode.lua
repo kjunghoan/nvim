@@ -1,7 +1,7 @@
 -- https://github.com/coder/claudecode.nvim
 vim.pack.add({
-  "https://github.com/folke/snacks.nvim",
-  "https://github.com/coder/claudecode.nvim",
+  gh("folke/snacks.nvim"),
+  gh("coder/claudecode.nvim"),
 })
 
 require("claudecode").setup({

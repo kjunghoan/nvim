@@ -1,8 +1,8 @@
 vim.pack.add({
-  "https://github.com/rafamadriz/friendly-snippets",
-  "https://github.com/budimanjojo/k8s-snippets",
-  { src = "https://github.com/L3MON4D3/LuaSnip", version = vim.version.range("2") },
-  { src = "https://github.com/saghen/blink.cmp", version = vim.version.range("1") },
+  gh("rafamadriz/friendly-snippets"),
+  gh("budimanjojo/k8s-snippets"),
+  { src = gh("L3MON4D3/LuaSnip"), version = vim.version.range("2") },
+  { src = gh("saghen/blink.cmp"), version = vim.version.range("1") },
 })
 
 require("luasnip.loaders.from_vscode").lazy_load()

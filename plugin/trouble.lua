@@ -1,5 +1,5 @@
 -- https://github.com/folke/trouble.nvim
-vim.pack.add({ "https://github.com/folke/trouble.nvim" })
+vim.pack.add({ gh("folke/trouble.nvim") })
 
 local flat_list_sorted_by_location = {
   groups = {},

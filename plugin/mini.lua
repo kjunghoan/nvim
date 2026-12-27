@@ -1,7 +1,7 @@
 vim.pack.add({
-  "https://github.com/nvim-mini/mini.statusline",
-  "https://github.com/nvim-mini/mini.ai",
-  "https://github.com/nvim-mini/mini.surround",
+  gh("nvim-mini/mini.statusline"),
+  gh("nvim-mini/mini.ai"),
+  gh("nvim-mini/mini.surround"),
 })
 
 local mini_statusline = require("mini.statusline")

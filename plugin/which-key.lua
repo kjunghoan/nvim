@@ -1,4 +1,4 @@
-vim.pack.add({ "https://github.com/folke/which-key.nvim" })
+vim.pack.add({ gh("folke/which-key.nvim") })
 require("which-key").setup({})
 
 require("which-key").add({
@@ -7,6 +7,7 @@ require("which-key").add({
   { "<leader>e", group = "Sops" },
   { "<leader>f", group = "Find" },
   { "<leader>g", group = "Git" },
+  { "<leader>ga", group = "Atlas" },
   { "<leader>l", group = "LSP" },
   { "<leader>o", group = "Obsidian" },
   { "<leader>p", group = "Oil" },

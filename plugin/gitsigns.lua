@@ -1,4 +1,4 @@
-vim.pack.add({ "https://github.com/lewis6991/gitsigns.nvim" })
+vim.pack.add({ gh("lewis6991/gitsigns.nvim") })
 require("gitsigns").setup({
   signs = {
     add = { text = "│" },
@@ -34,6 +34,6 @@ vim.keymap.set("n", "<leader>gk", function()
 end, { desc = "Prev Hunk" })
 vim.keymap.set("n", "<leader>gp", gs.preview_hunk, { desc = "Preview Hunk" })
 vim.keymap.set("n", "<leader>gr", gs.reset_hunk, { desc = "Reset Hunk" })
-vim.keymap.set("n", "<leader>gl", gs.toggle_current_line_blame, { desc = "Toggle Blame" })
+vim.keymap.set("n", "<leader>gb", gs.toggle_current_line_blame, { desc = "Toggle Blame" })
 vim.keymap.set("n", "<leader>gR", gs.reset_buffer, { desc = "Reset Buffer" })
 vim.keymap.set("n", "<leader>gs", gs.stage_hunk, { desc = "Toggle Stage Hunk" })

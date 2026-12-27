@@ -1,7 +1,7 @@
 vim.pack.add({
-  "https://github.com/saghen/blink.download",
+  gh("saghen/blink.download"),
   {
-    src = "https://github.com/Ramilito/kubectl.nvim",
+    src = gh("Ramilito/kubectl.nvim"),
     version = vim.version.range("2"),
   },
 })

@@ -1,4 +1,4 @@
-vim.pack.add({ "https://github.com/folke/snacks.nvim" })
+vim.pack.add({ gh("folke/snacks.nvim") })
 
 local lowercase_image_formats = {
   "png",
@@ -65,7 +65,6 @@ require("snacks").setup({
     only_current = true,
   },
   scope = { enabled = true, treesitter = { enabled = false } },
-  lazygit = { enabled = true },
   gh = { enabled = true },
   image = {
     enabled = true,
@@ -96,11 +95,6 @@ end, { desc = "Buffers" })
 vim.keymap.set("n", "<leader>ls", function()
   Snacks.picker.spelling()
 end, { desc = "Spelling Suggestions" })
-
--- lazygit
-vim.keymap.set("n", "<leader>gg", function()
-  Snacks.lazygit()
-end, { desc = "Lazygit" })
 
 -- gh
 vim.keymap.set("n", "<leader>gh", "<cmd>Snacks gh<CR>", { desc = "Github" })

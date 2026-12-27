@@ -1,8 +1,13 @@
 return {
+  gitlab = { used as fallbacks, set env vars locally per scope/dir to use multiple
+    host = "",
+    ssh_alias = "",
+  },
   obsidian_workspaces = {
-    {
+    { add more as needed
       name = "",
       path = "",
     },
+    
   }
 }

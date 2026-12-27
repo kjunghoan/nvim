@@ -11,7 +11,7 @@ if #workspaces == 0 then
 end
 
 vim.pack.add({
-  { src = "https://github.com/obsidian-nvim/obsidian.nvim", version = vim.version.range("*") },
+  { src = gh("obsidian-nvim/obsidian.nvim"), version = vim.version.range("*") },
 })
 
 local function note_id_from_title(title)

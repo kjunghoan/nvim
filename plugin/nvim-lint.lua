@@ -1,4 +1,4 @@
-vim.pack.add({ "https://codeberg.org/mfussenegger/nvim-lint" })
+vim.pack.add({ cb("mfussenegger/nvim-lint") })
 local lint = require("lint")
 lint.linters_by_ft = {
   go = { "golangcilint" },

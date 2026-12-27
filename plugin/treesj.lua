@@ -1,4 +1,4 @@
-vim.pack.add({ "https://github.com/Wansmer/treesj" })
+vim.pack.add({ gh("Wansmer/treesj") })
 require("treesj").setup({ use_default_keymaps = false })
 vim.keymap.set("n", "gS", function()
   require("treesj").toggle()

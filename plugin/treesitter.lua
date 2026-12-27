@@ -12,7 +12,7 @@ vim.api.nvim_create_autocmd("PackChanged", {
   end,
 })
 
-vim.pack.add({ "https://github.com/nvim-treesitter/nvim-treesitter" })
+vim.pack.add({ gh("nvim-treesitter/nvim-treesitter") })
 
 local parsers_to_install = {
   "bash",

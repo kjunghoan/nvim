@@ -15,4 +15,4 @@ vim.api.nvim_create_autocmd("PackChanged", {
   end,
 })
 
-vim.pack.add({ "https://github.com/bezhermoso/tree-sitter-ghostty" })
+vim.pack.add({ gh("bezhermoso/tree-sitter-ghostty") })

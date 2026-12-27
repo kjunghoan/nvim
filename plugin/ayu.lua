@@ -1,5 +1,5 @@
 -- https://github.com/Shatur/neovim-ayu
-vim.pack.add({ "https://github.com/Shatur/neovim-ayu" })
+vim.pack.add({ gh("Shatur/neovim-ayu") })
 require("ayu").setup({
   mirage = true,
   overrides = {

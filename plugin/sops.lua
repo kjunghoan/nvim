@@ -1,5 +1,5 @@
 -- https://github.com/trixnz/sops.nvim
-vim.pack.add({ "https://github.com/trixnz/sops.nvim" })
+vim.pack.add({ gh("trixnz/sops.nvim") })
 
 local sops = require("sops")
 local sops_util = require("sops.util")

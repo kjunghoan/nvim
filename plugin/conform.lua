@@ -17,7 +17,6 @@ require("conform").setup({
     typescript = { "prettier" },
     typescriptreact = { "prettier" },
     vue = { "prettier" },
-    -- markdown = { "prettier" },
     markdown = { "rumdl" },
     typst = { "typstyle" },
     tex = { "tex-fmt" },

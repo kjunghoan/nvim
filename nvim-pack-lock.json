@@ -153,6 +153,10 @@
       "rev": "26592d8fab2a4c133d2a5d95e90d2ba54eb3c018",
       "src": "https://github.com/trixnz/sops.nvim"
     },
+    "teamtype-nvim": {
+      "rev": "279664e9eb21b1ebef2993f0a6311de1294042d4",
+      "src": "https://github.com/teamtype/teamtype-nvim"
+    },
     "todo-comments.nvim": {
       "rev": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668",
       "src": "https://github.com/folke/todo-comments.nvim"

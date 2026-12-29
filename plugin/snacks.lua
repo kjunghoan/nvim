@@ -19,11 +19,22 @@ local lowercase_image_formats = {
   "icns",
 }
 
-local image_formats_in_both_cases = {}
-for _, format in ipairs(lowercase_image_formats) do
-  table.insert(image_formats_in_both_cases, format)
-  table.insert(image_formats_in_both_cases, format:upper())
+-- With 'fileignorecase', both patterns would attach a viewer to the same buffer.
+local image_formats = vim.list_extend({}, lowercase_image_formats)
+if not vim.o.fileignorecase then
+  for _, format in ipairs(lowercase_image_formats) do
+    table.insert(image_formats, format:upper())
+  end
 end
+
+-- Rasterize at high resolution, then replace wide margins with a small gutter.
+-- The output density controls Snacks' display size without resampling the pixels.
+-- stylua: ignore
+local pdf_args = {
+  "-density", 192, "{src}[{page}]", "-background", "white", "-alpha", "remove",
+  "-bordercolor", "white", "-border", 1, "-trim", "+repage", "-border", 24,
+  "-units", "PixelsPerInch", "-density", 72,
+}
 
 require("snacks").setup({
   picker = {
@@ -68,7 +79,10 @@ require("snacks").setup({
   gh = { enabled = true },
   image = {
     enabled = true,
-    formats = image_formats_in_both_cases,
+    formats = image_formats,
+    -- Snacks cache keys omit conversion options, so bypass previously trimmed pages.
+    cache = vim.fn.stdpath("cache") .. "/snacks/image-compact",
+    convert = { magick = { pdf = pdf_args, PDF = pdf_args } },
   },
 })
 

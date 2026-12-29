@@ -10,7 +10,7 @@ require("which-key").add({
   { "<leader>ga", group = "Atlas" },
   { "<leader>l", group = "LSP" },
   { "<leader>o", group = "Obsidian" },
-  { "<leader>p", group = "Oil" },
+  { "<leader>p", group = "File managers" },
   { "<leader>q", group = "Trouble" },
   { "<leader>r", group = "Rest" },
   { "<leader>s", group = "Split" },

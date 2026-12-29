@@ -64,7 +64,7 @@ end
 ---@param buf integer
 local function attach_page_keymaps(buf)
   local map = function(keys, action, desc)
-    vim.keymap.set("n", keys, action, { buffer = buf, silent = true, desc = desc })
+    vim.keymap.set("n", keys, action, { buf = buf, silent = true, desc = desc })
   end
   map("l", function()
     go_to_page(buf, state_by_buf[buf].current_page + vim.v.count1)
@@ -92,13 +92,13 @@ local function attach_pdf_pager(buf)
   render_page_indicator(buf)
 
   vim.api.nvim_create_autocmd("BufWinEnter", {
-    buffer = buf,
+    buf = buf,
     callback = function()
       render_page_indicator(buf)
     end,
   })
   vim.api.nvim_create_autocmd("BufWipeout", {
-    buffer = buf,
+    buf = buf,
     once = true,
     callback = function()
       state_by_buf[buf] = nil

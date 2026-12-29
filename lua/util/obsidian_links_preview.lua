@@ -9,7 +9,7 @@ local function resolve_link_to_path(link)
   if not parsed_reference then
     return nil
   end
-  local location = vim.uri_decode(parsed_reference.target) or parsed_reference.target
+  local location = vim.uri.decode(parsed_reference.target) or parsed_reference.target
   return require("obsidian.link").resolve_link_path(location)
 end
 

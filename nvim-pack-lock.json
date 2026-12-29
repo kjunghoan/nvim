@@ -197,6 +197,10 @@
     "xml2lua": {
       "rev": "b0d2b0b156b4e66078da2dc4b31d978daa69b3ef",
       "src": "https://github.com/manoelcampos/xml2lua"
+    },
+    "yazi.nvim": {
+      "rev": "7620812e4f5e0b6430ad790dffaba87d6997a3ed",
+      "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
 }
